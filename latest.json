@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "apk": "StremioNext-0.5.0.apk",
-  "sha256": "ade18e8a97785ed53fad87ef2e43e2b0c0f2c1eb4b391246d301e4349c106490",
-  "notes": "Simpler TV controls, recommended playback defaults, visible-button mode, background startup and automatic update alerts.",
-  "signature": "gmqDuEu6S3r0z4hOPorj+Tb1oNXk6Cb7pRgNLEBZ8v19xMd3O78/lkC320LglLJeVP0GAFKiAnRrCT4E1+56Bg=="
+  "versionCode": 6,
+  "versionName": "0.5.1",
+  "apk": "StremioNext-0.5.1.apk",
+  "sha256": "2f425c3325c779405da2bc2fedc306af4c5dbdbd3323af2a70d16c4116b50af4",
+  "notes": "Fixes a crash in accessibility startup and diagnostics. Repairs saved Next episode settings automatically.",
+  "signature": "ytYY40dHlV0XM0YLIYT5B5UMLJMFyye5XvBDlySTeITkhvuVoT7mFMz+opreuN8BOywCUS6lXfs+dVNeORR/Dg=="
 }
