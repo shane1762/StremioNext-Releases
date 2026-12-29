@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6.0",
-  "apk": "StremioNext-0.6.0.apk",
-  "sha256": "7e628cef48dadc909ff41e249cf8a34e573c00ed6ee1ce7994a18556dd8bfcb9",
-  "notes": "Automatic English subtitles, remembered audio timing and optional audio correction. Turn off Stremio captions to avoid duplicates.",
-  "signature": "NTNMnMok1Vx2/Tnzdx6cXOKbPTJNR6qhIn8cOPvoceI4VEVXt+t+UUais5Upm1x7MNjDGatcmZ0ln/uOup+sCQ=="
+  "versionCode": 8,
+  "versionName": "0.6.1",
+  "apk": "StremioNext-0.6.1.apk",
+  "sha256": "91153d1bd612caa95ea5cad7cfbd2e44e6b7baacf2d56a3782ccbc70cf821e5a",
+  "notes": "Recognizes the Google TV Play Now and Dismiss episode card. Starts a cancelable countdown even without online timing. Unmarked scenes may be skipped.",
+  "signature": "vBuVCjpgjzpKzw2NyxofrY4KGD8cRw8KXOJuK7NwotJDmo9K6QlVNQIkR9HEKTT8Hlm/uQW1rcSr1afkqCGVBQ=="
 }
