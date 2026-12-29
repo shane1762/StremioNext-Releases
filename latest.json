@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.1",
-  "apk": "StremioNext-0.5.1.apk",
-  "sha256": "2f425c3325c779405da2bc2fedc306af4c5dbdbd3323af2a70d16c4116b50af4",
-  "notes": "Fixes a crash in accessibility startup and diagnostics. Repairs saved Next episode settings automatically.",
-  "signature": "ytYY40dHlV0XM0YLIYT5B5UMLJMFyye5XvBDlySTeITkhvuVoT7mFMz+opreuN8BOywCUS6lXfs+dVNeORR/Dg=="
+  "versionCode": 7,
+  "versionName": "0.6.0",
+  "apk": "StremioNext-0.6.0.apk",
+  "sha256": "7e628cef48dadc909ff41e249cf8a34e573c00ed6ee1ce7994a18556dd8bfcb9",
+  "notes": "Automatic English subtitles, remembered audio timing and optional audio correction. Turn off Stremio captions to avoid duplicates.",
+  "signature": "NTNMnMok1Vx2/Tnzdx6cXOKbPTJNR6qhIn8cOPvoceI4VEVXt+t+UUais5Upm1x7MNjDGatcmZ0ln/uOup+sCQ=="
 }
