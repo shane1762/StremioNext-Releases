@@ -1,7 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "apk": "StremioNext-0.4.0.apk",
-  "sha256": "b158693c6a8011a169b43464ac66afa3c487e7751749e58015a106b050687e31",
-  "notes": "Playback verification, guided setup, series preferences, credit learning, subtitle drift correction, sleep timer and update reminders."
+  "versionCode": 5,
+  "versionName": "0.5.0",
+  "apk": "StremioNext-0.5.0.apk",
+  "sha256": "ade18e8a97785ed53fad87ef2e43e2b0c0f2c1eb4b391246d301e4349c106490",
+  "notes": "Simpler TV controls, recommended playback defaults, visible-button mode, background startup and automatic update alerts.",
+  "signature": "gmqDuEu6S3r0z4hOPorj+Tb1oNXk6Cb7pRgNLEBZ8v19xMd3O78/lkC320LglLJeVP0GAFKiAnRrCT4E1+56Bg=="
 }
