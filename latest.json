@@ -1,6 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "apk": "StremioNext-0.3.0.apk",
-  "sha256": "41a478cd5f2e39c0edf21975169cb8048820ca913f2e06a5db4b68ee2aa0de93"
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "apk": "StremioNext-0.4.0.apk",
+  "sha256": "b158693c6a8011a169b43464ac66afa3c487e7751749e58015a106b050687e31",
+  "notes": "Playback verification, guided setup, series preferences, credit learning, subtitle drift correction, sleep timer and update reminders."
 }
