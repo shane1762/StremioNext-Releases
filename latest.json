@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.9.0",
-  "apk": "StremioNext-0.9.0.apk",
-  "sha256": "42521f55256e616613b456535d7bdd25bb2b148ceba656410ce2eda5bb9a84be",
-  "notes": "Hands-free English subtitle matching without automatic capture. Improved episode lookup, release comparisons, verified source changes and saved corrections. Optional 90-second audio calibration.",
-  "signature": "OoHAfzU6LmzdbBwWMjcKX3fZGaMuxKV/f0Ka7hiRkJXMXYh6wEmre2jzJgCaVF4FYOz+UcZsnnWx4BiSr8BoDw=="
+  "versionCode": 17,
+  "versionName": "0.9.1",
+  "apk": "StremioNext-0.9.1.apk",
+  "sha256": "a8aefa09147260946e8dd7502f0028b61a767055f188920902103502d63621f2",
+  "notes": "Checks episode titles across same-name shows such as Supernatural. Sync monitor separates catalog errors from uncertain matches. No capture required.",
+  "signature": "YnMJCiCp0c9piTI6622LajsC1xNqYpZGv4bgaKAm4LfHZRqVL9oldHhmpAiPX6uioG1YMgdZwlcVFXnwPI/fCw=="
 }
