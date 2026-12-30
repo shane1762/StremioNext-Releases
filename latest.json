@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.8.1",
-  "apk": "StremioNext-0.8.1.apk",
-  "sha256": "f169709fc25ae421688c346fbd1c49f72405a41c9a48ae0be5a897df9459270b",
-  "notes": "Hands-free subtitle setup via Windows 1.5.0 or Next settings. Approve capture on the TV when requested. Exact verified delays can be reused without recording.",
-  "signature": "Z0t70yXNXf5CNpyboqAnPaJo1Xq6Wo6VcJDhHWGMmBUiYLa2GMsIeEw4SeZtHPYkGGmWXqX8ALj/f24DO1JWBg=="
+  "versionCode": 15,
+  "versionName": "0.8.2",
+  "apk": "StremioNext-0.8.2.apk",
+  "sha256": "2a16322bb32f92cc1e9589913ad197eb7b02ca856cf2c6eaf70d7f27a9fbba58",
+  "notes": "Windows 1.6.0 Sync monitor shows audio estimates, native delay readbacks and fresh timing checks during playback.",
+  "signature": "et6kEu5Ca0lgLhur1LkasqjNr0m2CPpLw3dywUD9Uc3kDGr7v5Yj6Huo9y/H/xV7iCU1o7q4t12VQ3oPdBY7Bw=="
 }
