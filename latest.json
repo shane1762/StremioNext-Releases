@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.7.2",
-  "apk": "StremioNext-0.7.2.apk",
-  "sha256": "8a9c41d7746bc462efe9298396b9f7e8f171fedd9180cd1e8774d708ffade0d0",
-  "notes": "Use Stremio subtitles by default. Earlier credit estimates compare timing across releases and combine adjacent credit sequences. Autoplay controls unchanged.",
-  "signature": "nAXh0tsKDdf4iU7Hv391j+XffMpALiinyGv2Ha5Wto/ASp3gylvYofYctpvSUFpbjW1Zh51B+LVUQyUGjK63Aw=="
+  "versionCode": 13,
+  "versionName": "0.8.0",
+  "apk": "StremioNext-0.8.0.apk",
+  "sha256": "60e91cc4e66045fa05e8bc229258e8b63810f7d1f50cad06115f574469883192",
+  "notes": "Native English subtitle sync beta. Keep Stremio subtitles on. Choose Start sync and approve Android capture. Next checks delay steps, monitors drift and stops when the source or controls are unclear.",
+  "signature": "7rH2yizzoOEqMuZrpfIvEZx3sEUAOHlD3fyQzRznotafFE6xRB7KOn1FA5Tk2H2MoTDcOoIXktEcF1Em3yW0Aw=="
 }
