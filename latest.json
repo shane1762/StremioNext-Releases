@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.8.0",
-  "apk": "StremioNext-0.8.0.apk",
-  "sha256": "60e91cc4e66045fa05e8bc229258e8b63810f7d1f50cad06115f574469883192",
-  "notes": "Native English subtitle sync beta. Keep Stremio subtitles on. Choose Start sync and approve Android capture. Next checks delay steps, monitors drift and stops when the source or controls are unclear.",
-  "signature": "7rH2yizzoOEqMuZrpfIvEZx3sEUAOHlD3fyQzRznotafFE6xRB7KOn1FA5Tk2H2MoTDcOoIXktEcF1Em3yW0Aw=="
+  "versionCode": 14,
+  "versionName": "0.8.1",
+  "apk": "StremioNext-0.8.1.apk",
+  "sha256": "f169709fc25ae421688c346fbd1c49f72405a41c9a48ae0be5a897df9459270b",
+  "notes": "Hands-free subtitle setup via Windows 1.5.0 or Next settings. Approve capture on the TV when requested. Exact verified delays can be reused without recording.",
+  "signature": "Z0t70yXNXf5CNpyboqAnPaJo1Xq6Wo6VcJDhHWGMmBUiYLa2GMsIeEw4SeZtHPYkGGmWXqX8ALj/f24DO1JWBg=="
 }
