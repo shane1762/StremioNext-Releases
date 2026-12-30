@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.6.2",
-  "apk": "StremioNext-0.6.2.apk",
-  "sha256": "60a76ce4b77cad7410ebc3bad3d13851263ce3850a42de91ca9ab669591e761a",
-  "notes": "Bottom-right countdown, playback recheck on reconnect and a final 20-second fallback for listed episodes when credits are missing. Check Accessibility after updating.",
-  "signature": "kK69z8/TDKIoy1xd/mR/t0oeHs/awrglmrk3qqzruhOB/m0mwXvJvC9gVKh17UuzkpJS7qkorIbsf62hCm2vDQ=="
+  "versionCode": 10,
+  "versionName": "0.7.0",
+  "apk": "StremioNext-0.7.0.apk",
+  "sha256": "bfb950d9bafa56384fe1ece6223cd2f2b0b5b45b0464372aca92d55cd0ef7659",
+  "notes": "TV Play Now focus detection, remote OK on supported devices, title matching, bottom-right countdown and playback verification. Check Accessibility after updating.",
+  "signature": "JfpVC6iECAsgO2ssjOl4DkEDNgDALUyeIaHRHmAjx5zz7aiKFzVHb6GtIolzVFsCWM0jCIrK/hICuGRb6uIABw=="
 }
