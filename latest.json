@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.8.2",
-  "apk": "StremioNext-0.8.2.apk",
-  "sha256": "2a16322bb32f92cc1e9589913ad197eb7b02ca856cf2c6eaf70d7f27a9fbba58",
-  "notes": "Windows 1.6.0 Sync monitor shows audio estimates, native delay readbacks and fresh timing checks during playback.",
-  "signature": "et6kEu5Ca0lgLhur1LkasqjNr0m2CPpLw3dywUD9Uc3kDGr7v5Yj6Huo9y/H/xV7iCU1o7q4t12VQ3oPdBY7Bw=="
+  "versionCode": 16,
+  "versionName": "0.9.0",
+  "apk": "StremioNext-0.9.0.apk",
+  "sha256": "42521f55256e616613b456535d7bdd25bb2b148ceba656410ce2eda5bb9a84be",
+  "notes": "Hands-free English subtitle matching without automatic capture. Improved episode lookup, release comparisons, verified source changes and saved corrections. Optional 90-second audio calibration.",
+  "signature": "OoHAfzU6LmzdbBwWMjcKX3fZGaMuxKV/f0Ka7hiRkJXMXYh6wEmre2jzJgCaVF4FYOz+UcZsnnWx4BiSr8BoDw=="
 }
