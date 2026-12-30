@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.7.0",
-  "apk": "StremioNext-0.7.0.apk",
-  "sha256": "bfb950d9bafa56384fe1ece6223cd2f2b0b5b45b0464372aca92d55cd0ef7659",
-  "notes": "TV Play Now focus detection, remote OK on supported devices, title matching, bottom-right countdown and playback verification. Check Accessibility after updating.",
-  "signature": "JfpVC6iECAsgO2ssjOl4DkEDNgDALUyeIaHRHmAjx5zz7aiKFzVHb6GtIolzVFsCWM0jCIrK/hICuGRb6uIABw=="
+  "versionCode": 11,
+  "versionName": "0.7.1",
+  "apk": "StremioNext-0.7.1.apk",
+  "sha256": "f70a513ea4778f01dc2ab0682cfdee586e3b24631f14516c32ea20f1d38a3a50",
+  "notes": "Hands-free countdown, earlier credit estimates from matching subtitle tracks, separated TV prompts and one guarded autoplay fallback. Check Accessibility after updating.",
+  "signature": "ULRb3nhlatV/gpF2PtfAccK6O5jaLYN6VroGs857TDp2Gmnigxacb4asR4q9YtrmGjSYckOFpXmntzSEuJYxAg=="
 }
