@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.7.1",
-  "apk": "StremioNext-0.7.1.apk",
-  "sha256": "f70a513ea4778f01dc2ab0682cfdee586e3b24631f14516c32ea20f1d38a3a50",
-  "notes": "Hands-free countdown, earlier credit estimates from matching subtitle tracks, separated TV prompts and one guarded autoplay fallback. Check Accessibility after updating.",
-  "signature": "ULRb3nhlatV/gpF2PtfAccK6O5jaLYN6VroGs857TDp2Gmnigxacb4asR4q9YtrmGjSYckOFpXmntzSEuJYxAg=="
+  "versionCode": 12,
+  "versionName": "0.7.2",
+  "apk": "StremioNext-0.7.2.apk",
+  "sha256": "8a9c41d7746bc462efe9298396b9f7e8f171fedd9180cd1e8774d708ffade0d0",
+  "notes": "Use Stremio subtitles by default. Earlier credit estimates compare timing across releases and combine adjacent credit sequences. Autoplay controls unchanged.",
+  "signature": "nAXh0tsKDdf4iU7Hv391j+XffMpALiinyGv2Ha5Wto/ASp3gylvYofYctpvSUFpbjW1Zh51B+LVUQyUGjK63Aw=="
 }
