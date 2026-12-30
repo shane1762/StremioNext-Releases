@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.11.0",
-  "apk": "StremioNext-0.11.0.apk",
-  "sha256": "3691ba91a8b57137467a34f595e366f661d3508711f72f814cbb2d2ca1a10901",
-  "notes": "Improved episode recognition, credit detection, Auto Next, opening skips with Undo, and local playback monitor. Timing lookup can use IntroDB as a fallback.",
-  "signature": "6RLf3bxUmr0h1Ij7+yB+d65l4HR6P4kIZCD1d6QZN6rB1+utZnfqOzJZdGoEzBpBxqsKZfRuoFK9WF3IIMSFBw=="
+  "versionCode": 20,
+  "versionName": "0.12.0",
+  "apk": "StremioNext-0.12.0.apk",
+  "sha256": "d73818ad68af471413e3c8b086f208add4b29550425709b278245044e11dc810",
+  "notes": "Earlier credit checks, clearer Skip Intro prompts, manual 30-second fallback, verified seeks, season learning, and playback diagnostics. Optional screen checks stay on the device.",
+  "signature": "HDnZagHorX5sJmMmVKpXBSsMQ4a2wkK5RpalMoQmwo9fAm6WKCYcbnvH8Qkh+QVw+cPqckD8Nl19ArDOp/niAg=="
 }
