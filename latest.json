@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "0.12.1",
-  "apk": "StremioNext-0.12.1.apk",
-  "sha256": "acabbaa5403e89f0383cd340c2d732e5284d76cc63cc4b5532a93586a65bab59",
-  "notes": "Skip Intro now waits for your click for up to 10 seconds. Reopen the playback controls to show it again during the intro. Timed intro skips land four seconds earlier. Auto Next stays automatic.",
-  "signature": "TTPhq66ozySaGo9d8dzejLugB9DZzQLoMtWW8D9rW8Ve8xlmcS5WzCAtU6RAzUPE3DBxYhpP6R+SpzWAuM3PDg=="
+  "versionCode": 22,
+  "versionName": "0.13.0",
+  "apk": "StremioNext-0.13.0.apk",
+  "sha256": "ffaff3f052bc71412e5ed0dac388bbf3e74b7037bc082ab8a056e3b9e479fe67",
+  "notes": "Manual Skip Intro, adjustable skips, optional local intro recognition, confidence-based Auto Next, additional scene protection and playback history.",
+  "signature": "KTY5DDY3XATOZ0qrRMovfeECgVIfw0PkwkQ5wjaHsh8nN2TtWH2xA7TWH2HipxWFzF5pVa+HkEfvapuk0l3hAQ=="
 }
