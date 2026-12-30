@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.1",
-  "apk": "StremioNext-0.6.1.apk",
-  "sha256": "91153d1bd612caa95ea5cad7cfbd2e44e6b7baacf2d56a3782ccbc70cf821e5a",
-  "notes": "Recognizes the Google TV Play Now and Dismiss episode card. Starts a cancelable countdown even without online timing. Unmarked scenes may be skipped.",
-  "signature": "vBuVCjpgjzpKzw2NyxofrY4KGD8cRw8KXOJuK7NwotJDmo9K6QlVNQIkR9HEKTT8Hlm/uQW1rcSr1afkqCGVBQ=="
+  "versionCode": 9,
+  "versionName": "0.6.2",
+  "apk": "StremioNext-0.6.2.apk",
+  "sha256": "60a76ce4b77cad7410ebc3bad3d13851263ce3850a42de91ca9ab669591e761a",
+  "notes": "Bottom-right countdown, playback recheck on reconnect and a final 20-second fallback for listed episodes when credits are missing. Check Accessibility after updating.",
+  "signature": "kK69z8/TDKIoy1xd/mR/t0oeHs/awrglmrk3qqzruhOB/m0mwXvJvC9gVKh17UuzkpJS7qkorIbsf62hCm2vDQ=="
 }
