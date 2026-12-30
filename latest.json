@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.10.0",
-  "apk": "StremioNext-0.10.0.apk",
-  "sha256": "f83aac3532c53be9a2714c36f7f4e0b4270abd9f309351b4cb9b2c3a488ded47",
-  "notes": "Removed subtitle and audio matching. Faster episode and timing lookups, improved countdown timing, credit protection and opening skips.",
-  "signature": "w5VP9ZEF0FpwgHqDLsoKXtIYZ3kCxbVN+2sEZPLwZrVJjhlmxeRADbPps881ML/lVbpgtuZ3k2wmNx42J9+ODw=="
+  "versionCode": 19,
+  "versionName": "0.11.0",
+  "apk": "StremioNext-0.11.0.apk",
+  "sha256": "3691ba91a8b57137467a34f595e366f661d3508711f72f814cbb2d2ca1a10901",
+  "notes": "Improved episode recognition, credit detection, Auto Next, opening skips with Undo, and local playback monitor. Timing lookup can use IntroDB as a fallback.",
+  "signature": "6RLf3bxUmr0h1Ij7+yB+d65l4HR6P4kIZCD1d6QZN6rB1+utZnfqOzJZdGoEzBpBxqsKZfRuoFK9WF3IIMSFBw=="
 }
